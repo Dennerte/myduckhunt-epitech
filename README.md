@@ -2,6 +2,11 @@
 
 A small arcade game built in C with CSFML for an Epitech Barcelona project. I worked on sprite animation, moving targets, mouse input and error handling. The game separates the main loop and event handling from asset-specific code.
 
+## Techniques covered
+
+- CSFML event handling for mouse input.
+- Sprite animation, moving targets, and separation of the game loop from asset handling.
+
 ## Build and run
 
 You need `make`, `clang` and the CSFML development libraries for graphics, windowing, system and audio.
